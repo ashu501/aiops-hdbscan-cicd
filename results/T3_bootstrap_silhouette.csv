@@ -1,0 +1,13 @@
+features,algorithm,n_valid,mean,ci_low,ci_high
+POST (paper),K-Means,30,0.7115,0.6847,0.729
+POST (paper),Mini-Batch K-Means,30,0.7124,0.6836,0.7534
+POST (paper),GMM,30,0.4209,0.384,0.4507
+POST (paper),DBSCAN,30,0.6127,0.4516,0.7605
+POST (paper),HDBSCAN,30,0.4275,0.278,0.5242
+POST (paper),Isolation Forest,30,0.6415,0.6338,0.6475
+PRE-build only,K-Means,30,0.4266,0.4166,0.436
+PRE-build only,Mini-Batch K-Means,30,0.4265,0.4165,0.436
+PRE-build only,GMM,30,0.3951,0.2471,0.4346
+PRE-build only,DBSCAN,30,0.2328,0.0854,0.3669
+PRE-build only,HDBSCAN,30,0.4506,0.2635,0.5882
+PRE-build only,Isolation Forest,30,0.3596,0.3526,0.3687

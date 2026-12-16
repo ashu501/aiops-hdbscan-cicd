@@ -1,0 +1,13 @@
+features,A,B,W,p,p_BH
+POST (paper),K-Means,Mini-Batch K-Means,19.0,0.43164,0.43164
+POST (paper),K-Means,GMM,0.0,0.00195,0.00234
+POST (paper),K-Means,Isolation Forest,0.0,0.00195,0.00234
+POST (paper),Mini-Batch K-Means,GMM,0.0,0.00195,0.00234
+POST (paper),Mini-Batch K-Means,Isolation Forest,0.0,0.00195,0.00234
+POST (paper),GMM,Isolation Forest,0.0,0.00195,0.00234
+PRE-build only,K-Means,Mini-Batch K-Means,7.0,0.03711,0.04453
+PRE-build only,K-Means,GMM,0.0,0.00195,0.00293
+PRE-build only,K-Means,Isolation Forest,0.0,0.00195,0.00293
+PRE-build only,Mini-Batch K-Means,GMM,0.0,0.00195,0.00293
+PRE-build only,Mini-Batch K-Means,Isolation Forest,0.0,0.00195,0.00293
+PRE-build only,GMM,Isolation Forest,27.0,1.0,1.0
